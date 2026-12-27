@@ -1,5 +1,7 @@
 # POP Lets
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/POP-Lets/)**
+
 A hyper-casual 3D puzzle game built in Unity. Swipe to move the player across the board and pop every pop-it bubble on the level to clear it.
 
 ## Gameplay / Features
